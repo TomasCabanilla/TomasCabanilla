@@ -10,7 +10,10 @@ Me enfoco en desarrollo **full stack**: apps web y móviles, backends con buena 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | **FlexWi** · trabajo final de carrera (código privado) | Marketplace para reservar turnos con profesionales y alquilar espacios por hora (móvil + web + API) | React Native (Expo), Next.js, NestJS, PostgreSQL, Prisma, Mercado Pago |
-| [**TP2-Docker**](https://github.com/TomasCabanilla/TP2-Docker) | API REST de tareas con frontend | Python, Flask |
+| [**Plataforma de reservas de hoteles**](https://github.com/TomasCabanilla/plataforma-reservas-hoteles) | App tipo Booking con microservicios, mensajería y búsqueda | Go, React, MongoDB, MySQL, RabbitMQ, Solr, Nginx, Docker Compose |
+| [**Motor gráfico con ray tracing**](https://github.com/TomasCabanilla/motor-grafico-raytracing) | Render 3D con ray tracing en CPU y en GPU (compute shader + BVH) | Python, ModernGL, GLSL |
+
+Los proyectos de la facultad los hice en equipo; cada README nombra a quienes participaron.
 
 ## Stack
 
