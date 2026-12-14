@@ -9,7 +9,7 @@ Me enfoco en desarrollo **full stack**: apps web y móviles, backends con buena 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**FlexWi**](https://github.com/TomasCabanilla/FlexWi) | Marketplace para reservar turnos con profesionales y alquilar espacios por hora (móvil + web + API) | React Native (Expo), Next.js, NestJS, PostgreSQL, Prisma, Mercado Pago |
+| **FlexWi** · trabajo final de carrera (código privado) | Marketplace para reservar turnos con profesionales y alquilar espacios por hora (móvil + web + API) | React Native (Expo), Next.js, NestJS, PostgreSQL, Prisma, Mercado Pago |
 | [**TP2-Docker**](https://github.com/TomasCabanilla/TP2-Docker) | API REST de tareas con frontend | Python, Flask |
 
 ## Stack
