@@ -15,6 +15,10 @@ Me enfoco en desarrollo **full stack**: apps web y móviles, backends con buena 
 
 Los proyectos de la facultad los hice en equipo; cada README nombra a quienes participaron.
 
+## Algoritmos y estructuras de datos
+
+Cursé **Programación III** (UCC), en **C++**: recursividad, listas enlazadas, pilas, colas, árboles, tablas hash y algoritmos de ordenamiento.
+
 ## Stack
 
 - **Lenguajes:** TypeScript, JavaScript, Python, Go, SQL, C++
