@@ -17,7 +17,7 @@ Los proyectos de la facultad los hice en equipo; cada README nombra a quienes pa
 
 ## Algoritmos y estructuras de datos
 
-Cursé **Programación III** (UCC), en **C++**: recursividad, listas enlazadas, pilas, colas, árboles, tablas hash y algoritmos de ordenamiento.
+Cursé **Programación III** (UCC), en **C++**: recursividad, listas enlazadas, pilas, colas, árboles, tablas hash y algoritmos de ordenamiento. Los ejercicios que resolví están en [**estructuras-de-datos-cpp**](https://github.com/TomasCabanilla/estructuras-de-datos-cpp).
 
 ## Stack
 
